@@ -31,7 +31,7 @@ uv run civic-signal forecast run --as-of 2026-05-08 --run-id analytic-polling-sm
 uv run civic-signal verify run --run-id analytic-polling-smoke
 ```
 
-Open `artifacts/runs/analytic-polling-smoke/diagnostics.html` for the report, charts and reward card. The default operational Bayesian backend is compact NumPyro/NUTS; choosing analytic here keeps the smoke bounded. On macOS, if editable imports fail, see the [installation troubleshooting and full command reference](docs/README-reference.md).
+Open `artifacts/runs/analytic-polling-smoke/diagnostics.html` for the report, charts and reward card. The Bayesian path is the production default in the repository configuration, using the compact NumPyro/NUTS backend; choosing analytic here keeps the smoke bounded. This is a configuration default, not a certification of live-source publication readiness. On macOS, if editable imports fail, see the [installation troubleshooting and full command reference](docs/README-reference.md).
 
 ## What the project provides
 
